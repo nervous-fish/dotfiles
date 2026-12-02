@@ -1,4 +1,4 @@
-config_version = 15
+config_version = 20
 
 [accessibility]
 ui_scale = 1.0000000074505806
@@ -8,7 +8,7 @@ blur_intensity = 0.0
 enabled = false
 
 [bar.default]
-background_opacity = 0.89999997988343239
+background_opacity = 0.8999999798834324
 capsule = true
 end = [ "tray", "notifications", "volume", "control-center", "widget" ]
 margin_ends = 0
@@ -16,7 +16,7 @@ padding = 2
 position = "left"
 radius_bottom_left = 0
 radius_top_left = 0
-scale = 1.2500000111758709
+scale = 1.250000011175871
 start = [ "widget_2", "keyboard_layout", "media" ]
 thickness = 42
 
@@ -60,7 +60,7 @@ widget_order = [ "lockscreen-login-box@DP-1" ]
     type = "login_box"
 
         [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-        background_color = "surface_variant"
+        background_color = "surface_container"
         background_opacity = 0.88
         background_radius = 12.0
         center_password_text = false
