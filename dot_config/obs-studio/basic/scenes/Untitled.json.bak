@@ -1,7 +1,7 @@
 {
     "name": "Untitled",
     "DesktopAudioDevice1": {
-        "prev_ver": 536936450,
+        "prev_ver": 553648131,
         "name": "Desktop Audio",
         "uuid": "945cc148-b028-4f6b-b4fc-dd9715d357e1",
         "id": "pulse_output_capture",
@@ -23,16 +23,19 @@
         "hotkeys": {
             "libobs.mute": [],
             "libobs.unmute": [],
+            "libobs.monitor-on": [],
+            "libobs.monitor-off": [],
             "libobs.push-to-mute": [],
             "libobs.push-to-talk": []
         },
         "deinterlace_mode": 0,
         "deinterlace_field_order": 0,
         "monitoring_type": 0,
+        "monitoring_enabled": false,
         "private_settings": {}
     },
     "AuxAudioDevice1": {
-        "prev_ver": 536936450,
+        "prev_ver": 553648131,
         "name": "Mic/Aux",
         "uuid": "621a76fe-1e1e-492e-81ef-23d42d80c48a",
         "id": "pulse_input_capture",
@@ -46,7 +49,7 @@
         "volume": 1.0,
         "balance": 0.5,
         "enabled": true,
-        "muted": false,
+        "muted": true,
         "push-to-mute": false,
         "push-to-mute-delay": 0,
         "push-to-talk": false,
@@ -54,23 +57,26 @@
         "hotkeys": {
             "libobs.mute": [],
             "libobs.unmute": [],
+            "libobs.monitor-on": [],
+            "libobs.monitor-off": [],
             "libobs.push-to-mute": [],
             "libobs.push-to-talk": []
         },
         "deinterlace_mode": 0,
         "deinterlace_field_order": 0,
         "monitoring_type": 0,
+        "monitoring_enabled": false,
         "private_settings": {}
     },
     "sources": [
         {
-            "prev_ver": 536936450,
+            "prev_ver": 553648131,
             "name": "Screen Capture (PipeWire)",
-            "uuid": "cfc63200-4599-467f-8235-9198b1dcb383",
+            "uuid": "b7de8719-ad43-4fe6-8b7e-679e485019e6",
             "id": "pipewire-screen-capture-source",
             "versioned_id": "pipewire-screen-capture-source",
             "settings": {
-                "RestoreToken": "w2M37m9jDYVMmQVxHxJvmw"
+                "RestoreToken": "UmYGWENjIkFG7_6ngpEKTg"
             },
             "mixers": 0,
             "sync": 0,
@@ -87,21 +93,22 @@
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "private_settings": {}
         },
         {
-            "prev_ver": 536936450,
+            "prev_ver": 553648131,
             "name": "Scene",
             "uuid": "fca3c5fc-09f9-449e-af58-7651c352d2d2",
             "id": "scene",
             "versioned_id": "scene",
             "settings": {
-                "id_counter": 3,
+                "id_counter": 6,
                 "custom_size": false,
                 "items": [
                     {
                         "name": "Screen Capture (PipeWire)",
-                        "source_uuid": "cfc63200-4599-467f-8235-9198b1dcb383",
+                        "source_uuid": "b7de8719-ad43-4fe6-8b7e-679e485019e6",
                         "visible": true,
                         "locked": false,
                         "rot": 0.0,
@@ -117,23 +124,23 @@
                         "crop_top": 0,
                         "crop_right": 0,
                         "crop_bottom": 0,
-                        "id": 3,
+                        "id": 6,
                         "group_item_backup": false,
                         "pos": {
                             "x": 0.0,
                             "y": 0.0
                         },
                         "pos_rel": {
-                            "x": -3.555555582046509,
+                            "x": -1.7777777910232544,
                             "y": -1.0
                         },
                         "scale": {
-                            "x": 1.0,
-                            "y": 1.0
+                            "x": 0.7627925276756287,
+                            "y": 0.7627118825912476
                         },
                         "scale_rel": {
-                            "x": 1.0,
-                            "y": 1.0
+                            "x": 1.0170567035675049,
+                            "y": 1.01694917678833
                         },
                         "bounds": {
                             "x": 0.0,
@@ -169,12 +176,13 @@
             "push-to-talk-delay": 0,
             "hotkeys": {
                 "OBSBasic.SelectScene": [],
-                "libobs.show_scene_item.3": [],
-                "libobs.hide_scene_item.3": []
+                "libobs.show_scene_item.6": [],
+                "libobs.hide_scene_item.6": []
             },
             "deinterlace_mode": 0,
             "deinterlace_field_order": 0,
             "monitoring_type": 0,
+            "monitoring_enabled": false,
             "canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
             "private_settings": {}
         }
@@ -217,7 +225,7 @@
     "saved_projectors": [],
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": -13,
+    "scaling_level": -1,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "modules": {
@@ -235,8 +243,8 @@
         }
     },
     "resolution": {
-        "x": 5120,
-        "y": 1440
+        "x": 1920,
+        "y": 1080
     },
     "version": 2
 }
