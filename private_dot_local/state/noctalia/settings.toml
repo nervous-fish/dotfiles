@@ -20,6 +20,9 @@ scale = 1.250000011175871
 start = [ "widget_2", "keyboard_layout", "media" ]
 thickness = 42
 
+[brightness]
+enable_scheduled_brightness = true
+
 [idle]
 behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
 
@@ -76,7 +79,7 @@ widget_order = [ "lockscreen-login-box@DP-1" ]
         show_weather = true
 
 [nightlight]
-enabled = false
+temperature_night = 3500
 
 [plugin_settings."alexander/screen-toolkit"]
 record-copy-to-clipboard = true
